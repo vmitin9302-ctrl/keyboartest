@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="app_name">AuraKey</string>
-    <string name="ime_name">AuraKey Keyboard</string>
-    <string name="subtype_de_de">Deutsch (QWERTZ)</string>
-    <string name="subtype_en_us">English (US)</string>
-    <string name="subtype_ru_ru">Русский</string>
-    <style name="Theme.AuraKey" parent="android:Theme.Material.NoActionBar"/>
-</resources>
